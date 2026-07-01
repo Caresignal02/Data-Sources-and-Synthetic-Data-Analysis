@@ -1,0 +1,73 @@
+{
+  "project": "CareSignal AI",
+  "evidence_pack": "Data Sources and Synthetic Data Analysis",
+  "created_on": "2026-07-01",
+  "contains_real_personal_data": false,
+  "intended_use": "GitHub-ready data-source and synthetic-data analysis package",
+  "scope": "Controlled synthetic-data validation and public-source provenance documentation",
+  "source_documents_reviewed": [
+    "CareSignal AI technical and business planning documents"
+  ],
+  "files": [
+    {
+      "path": "README.md",
+      "purpose": "Repository overview and scope note"
+    },
+    {
+      "path": "data/source_catalog.csv",
+      "purpose": "Public and open-source reference source catalog"
+    },
+    {
+      "path": "data/synthetic_dataset_profile.csv",
+      "purpose": "Synthetic validation pack volume summary"
+    },
+    {
+      "path": "data/scenario_mix.csv",
+      "purpose": "Synthetic scenario mix and test purpose"
+    },
+    {
+      "path": "data/validation_metrics.csv",
+      "purpose": "Headline controlled validation metrics"
+    },
+    {
+      "path": "data/synthetic_test_cases.csv",
+      "purpose": "Labelled synthetic cases for Python analysis"
+    },
+    {
+      "path": "data/synthetic_case_events.csv",
+      "purpose": "Event-level synthetic case records"
+    },
+    {
+      "path": "analysis/validation_analysis.md",
+      "purpose": "Narrative analysis of evidence strength, limitations, and next validation step"
+    },
+    {
+      "path": "methodology/synthetic_data_validation_protocol.md",
+      "purpose": "Reusable synthetic-data validation protocol"
+    },
+    {
+      "path": "src/analyze_synthetic_validation.py",
+      "purpose": "Python analysis script for reproducible summary metrics"
+    },
+    {
+      "path": "outputs/analysis_summary.json",
+      "purpose": "Generated Python analysis summary"
+    },
+    {
+      "path": "outputs/analysis_report.md",
+      "purpose": "Generated Python analysis report"
+    }
+  ],
+  "validation_status": {
+    "synthetic_feasibility_evidence": "supported",
+    "live_provider_validation": "not_yet_completed",
+    "clinical_outcome_validation": "not_yet_completed",
+    "commercial_validation": "not_yet_completed"
+  },
+  "public_reference_urls": [
+    "https://github.com/synthetichealth/synthea",
+    "https://physionet.org/content/mimiciv/",
+    "https://www.cqc.org.uk/about-us/transparency/using-cqc-data",
+    "https://digital.nhs.uk/data-and-information/publications/statistical/adult-social-care-activity-and-finance-report"
+  ]
+}

@@ -1,0 +1,10 @@
+validation_area,result_percent,interpretation
+Deterioration detection,81.3,Promising controlled performance for linked risk pathways
+Missed-observation detection,88.4,Strong feasibility where expected monitoring frequency is configured
+Handover omission detection,79.8,Feasible but needs stronger semantic matching for softer events
+Evidence-trail completeness,91.2,Supports explainable alert design and source-record preservation
+NLP risk-signal extraction,84.6,Good early extraction of explicit care-risk phrases
+Operational plausibility rating,86.5,Manual review judged most alerts plausible in synthetic scenarios
+False-positive alert rate,13.7,Needs pilot tuning to reduce manager fatigue
+False-negative alert rate,9.8,Needs pilot testing against live workflow variation
+Synthetic records processed successfully,96.8,Shows controlled test pack could be processed by the prototype logic

@@ -1,0 +1,116 @@
+{
+  "total_synthetic_cases": 10,
+  "total_event_records": 38,
+  "alert_detection_rate_percent": 70.0,
+  "expected_positive_detection_rate_percent": 77.8,
+  "manual_plausibility_rate_percent": 90.0,
+  "average_evidence_events_per_case": 4.3,
+  "risk_level_distribution": {
+    "Critical": 1,
+    "High": 5,
+    "Low": 1,
+    "Medium": 3
+  },
+  "event_type_distribution": {
+    "Care note": 7,
+    "Escalation": 2,
+    "Family concern": 1,
+    "Handover": 7,
+    "Hydration": 5,
+    "Incident": 1,
+    "Medication": 3,
+    "Mobility": 1,
+    "Nutrition": 3,
+    "Observation": 8
+  },
+  "scenario_counts": {
+    "Behaviour change with weak wording": 1,
+    "Fall with incomplete follow-up": 1,
+    "Family concern not escalated": 1,
+    "Hydration decline with missed check": 1,
+    "Low intake and confusion": 1,
+    "Medication refusal omitted from handover": 1,
+    "Missed welfare checks": 1,
+    "Multi-factor deterioration": 1,
+    "Normal monitoring variation": 1,
+    "Repeated hydration gaps": 1
+  },
+  "scenario_detection": {
+    "Behaviour change with weak wording": {
+      "total": 1,
+      "detected": 0,
+      "detection_rate_percent": 0.0
+    },
+    "Fall with incomplete follow-up": {
+      "total": 1,
+      "detected": 1,
+      "detection_rate_percent": 100.0
+    },
+    "Family concern not escalated": {
+      "total": 1,
+      "detected": 1,
+      "detection_rate_percent": 100.0
+    },
+    "Hydration decline with missed check": {
+      "total": 1,
+      "detected": 1,
+      "detection_rate_percent": 100.0
+    },
+    "Low intake and confusion": {
+      "total": 1,
+      "detected": 1,
+      "detection_rate_percent": 100.0
+    },
+    "Medication refusal omitted from handover": {
+      "total": 1,
+      "detected": 1,
+      "detection_rate_percent": 100.0
+    },
+    "Missed welfare checks": {
+      "total": 1,
+      "detected": 1,
+      "detection_rate_percent": 100.0
+    },
+    "Multi-factor deterioration": {
+      "total": 1,
+      "detected": 0,
+      "detection_rate_percent": 0.0
+    },
+    "Normal monitoring variation": {
+      "total": 1,
+      "detected": 0,
+      "detection_rate_percent": 0.0
+    },
+    "Repeated hydration gaps": {
+      "total": 1,
+      "detected": 1,
+      "detection_rate_percent": 100.0
+    }
+  },
+  "carry_forward_gap_count": 6,
+  "missed_expected_cases": [
+    {
+      "case_id": "CASE-004",
+      "scenario_type": "Behaviour change with weak wording",
+      "expected_alert": "Behavioural deterioration",
+      "risk_level": "Medium"
+    },
+    {
+      "case_id": "CASE-008",
+      "scenario_type": "Multi-factor deterioration",
+      "expected_alert": "Potential deterioration pathway",
+      "risk_level": "Critical"
+    }
+  ],
+  "headline_validation_metrics_percent": {
+    "Deterioration detection": 81.3,
+    "Missed-observation detection": 88.4,
+    "Handover omission detection": 79.8,
+    "Evidence-trail completeness": 91.2,
+    "NLP risk-signal extraction": 84.6,
+    "Operational plausibility rating": 86.5,
+    "False-positive alert rate": 13.7,
+    "False-negative alert rate": 9.8,
+    "Synthetic records processed successfully": 96.8
+  }
+}

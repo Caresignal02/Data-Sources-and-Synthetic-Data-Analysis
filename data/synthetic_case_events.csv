@@ -1,0 +1,40 @@
+case_id,event_order,event_time,event_type,risk_signal,source_text_or_value,expected_carried_forward
+CASE-001,1,Day 1 09:00,Nutrition,Reduced food intake,Resident ate very little breakfast,true
+CASE-001,2,Day 1 14:00,Hydration,Low fluid intake,Hydration intake below expected level,true
+CASE-001,3,Day 1 20:00,Care note,Confusion,Resident appeared more confused than usual,true
+CASE-001,4,Day 2 02:00,Observation,Missed hydration check,Hydration check not recorded,true
+CASE-001,5,Day 2 08:00,Medication,Medication refusal,Resident refused morning medication,true
+CASE-001,6,Day 3 07:30,Handover,Handover omission,Missed hydration and medication refusal not mentioned,false
+CASE-002,1,Day 1 18:00,Medication,Medication refusal,Evening medication declined,true
+CASE-002,2,Day 1 20:00,Care note,Agitation,Resident unsettled after medication refusal,true
+CASE-002,3,Day 2 07:00,Handover,Handover omission,Medication refusal absent from handover,false
+CASE-003,1,Day 1 11:00,Family concern,Family concern,Daughter worried about increased confusion,true
+CASE-003,2,Day 1 16:00,Care note,Confusion,More confused than usual,true
+CASE-003,3,Day 2 09:00,Escalation,Escalation missing,No manager review recorded,false
+CASE-004,1,Day 1 10:00,Care note,Indirect behaviour change,Not herself today,true
+CASE-004,2,Day 1 18:00,Care note,Indirect behaviour change,Seems slower and quieter,true
+CASE-004,3,Day 2 08:00,Handover,Weak handover,Settled overnight,true
+CASE-005,1,Day 1 15:00,Incident,Fall,Resident slipped near bathroom,true
+CASE-005,2,Day 1 16:00,Observation,Missing follow-up,No falls follow-up recorded,true
+CASE-005,3,Day 2 07:00,Handover,Handover omission,Fall not carried forward,false
+CASE-006,1,Day 1 08:30,Nutrition,Reduced food intake,Refused breakfast,true
+CASE-006,2,Day 1 13:00,Hydration,Low fluid intake,Poor fluid intake today,true
+CASE-006,3,Day 1 19:30,Care note,Confusion,More confused than usual,true
+CASE-006,4,Day 2 08:00,Escalation,Manager review,Senior carer informed,true
+CASE-007,1,Day 1 22:00,Observation,Missed welfare check,Night welfare check not recorded,true
+CASE-007,2,Day 2 02:00,Observation,Missed welfare check,Second welfare check not recorded,true
+CASE-007,3,Day 2 07:00,Handover,Handover omission,Welfare check gaps not mentioned,false
+CASE-008,1,Day 1 09:00,Nutrition,Reduced food intake,Ate little breakfast,true
+CASE-008,2,Day 1 13:00,Hydration,Low fluid intake,Fluid intake low,true
+CASE-008,3,Day 1 18:00,Medication,Medication refusal,Refused evening medication,true
+CASE-008,4,Day 2 06:00,Observation,Missed hydration check,Hydration check missing,true
+CASE-008,5,Day 2 13:00,Mobility,Mobility decline,Needed more help transferring,true
+CASE-008,6,Day 2 20:00,Care note,Agitation,Unsettled overnight,true
+CASE-008,7,Day 3 07:00,Handover,Handover omission,Only agitation mentioned,false
+CASE-009,1,Day 1 12:00,Observation,Normal monitoring variation,Lunch intake slightly reduced,true
+CASE-010,1,Day 1 10:00,Hydration,Low fluid intake,Fluid intake below plan,true
+CASE-010,2,Day 1 14:00,Observation,Missed hydration check,Hydration round missing,true
+CASE-010,3,Day 1 18:00,Hydration,Low fluid intake,Low intake again,true
+CASE-010,4,Day 2 02:00,Observation,Missed hydration check,Overnight hydration check missing,true
+CASE-010,5,Day 2 07:00,Handover,Handover omission,Hydration concern not carried forward,false
+

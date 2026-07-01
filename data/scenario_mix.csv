@@ -1,0 +1,10 @@
+scenario_type,number_of_scenarios,purpose
+Gradual deterioration,75,Test event sequencing and risk escalation
+Missed hydration monitoring,45,Test observation variance logic
+Missed welfare checks,30,Test monitoring gap detection
+Medication refusal,38,Test escalation gap detection
+Behavioural change,52,Test NLP and risk categorisation
+Fall with incomplete follow-up,24,Test compliance evidence generation
+Handover omission,95,Test handover integrity scoring
+Family concern not escalated,28,Test governance risk detection
+

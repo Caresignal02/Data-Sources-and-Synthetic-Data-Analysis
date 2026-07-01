@@ -1,0 +1,12 @@
+case_id,resident_id,scenario_type,expected_alert,detected_alert,risk_level,evidence_events,manual_review_plausible
+CASE-001,R-047,Hydration decline with missed check,Potential deterioration pathway,true,High,6,true
+CASE-002,R-083,Medication refusal omitted from handover,Handover omission,true,High,4,true
+CASE-003,R-114,Family concern not escalated,Governance escalation risk,true,Medium,3,true
+CASE-004,R-156,Behaviour change with weak wording,Behavioural deterioration,false,Medium,4,false
+CASE-005,R-192,Fall with incomplete follow-up,Compliance evidence gap,true,High,5,true
+CASE-006,R-204,Low intake and confusion,Potential deterioration pathway,true,High,5,true
+CASE-007,R-218,Missed welfare checks,Observation variance,true,Medium,3,true
+CASE-008,R-229,Multi-factor deterioration,Potential deterioration pathway,false,Critical,7,true
+CASE-009,R-237,Normal monitoring variation,No alert,false,Low,1,true
+CASE-010,R-244,Repeated hydration gaps,Observation variance,true,High,5,true
+

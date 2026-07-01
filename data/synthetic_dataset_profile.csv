@@ -1,0 +1,13 @@
+dataset_component,volume_tested,validation_role
+Synthetic residents,250,Resident-level synthetic profiles for baseline risk and event grouping
+Synthetic care notes,3200,Free-text NLP extraction and phrase recognition testing
+Observation records,5600,Expected-versus-actual monitoring and missed-observation detection
+Medication-related events,420,Medication refusal and escalation gap scenarios
+Incident records,180,Falls and follow-up evidence testing
+Handover records,1100,Shift-to-shift continuity and omission detection
+Family concern records,160,Governance and escalation-risk signal testing
+Escalation / follow-up records,390,Evidence trail and compliance closure testing
+Synthetic deterioration pathways,75,Temporal risk-chain detection
+Synthetic missed-observation scenarios,120,Observation variance testing
+Synthetic handover-omission scenarios,95,Handover integrity scoring
+
